@@ -123,12 +123,8 @@ document.addEventListener("DOMContentLoaded", () => {
         certificateCards.forEach(card => {
 
             const category = card.dataset.category;
-            const isFeatured = card.dataset.featured === "true";
 
-            if (
-                (filter === "featured" && isFeatured) ||
-                filter === category
-            ) {
+            if (filter === "all" || category === filter) {
                 card.style.display = "";
             } else {
                 card.style.display = "none";
@@ -139,7 +135,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (filterButtons.length > 0 && certificateCards.length > 0) {
 
-        filterCertificates("featured");
+        // Show all certificates by default
+        filterCertificates("all");
 
         filterButtons.forEach(button => {
 
@@ -157,7 +154,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
     }
-
 
     // =====================================
     // 6. EXPERIENCE IMAGE LIGHTBOX
