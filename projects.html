@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Amirah Afiqah — personal digital portfolio">
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png?v=3">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Projects | Amirah Afiqah</title>
+</head>
+
+<body>
+    <div class="progress"><span id="progressBar"></span></div>
+     <header class="header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html">AMIRAH<span>afiqah</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav id="navLinks" class="nav-links">
+                <a href="index.html">Home</a><a href="about.html">About</a><a
+                    href="education.html">Education</a><a href="skills.html">Skills</a><a
+                    href="experience.html">Experience</a><a href="projects.html">Projects</a><a
+                    href="certificates.html">Certificates</a><a class="mobile-contact" href="contact.html">Contact <span>↗</span></a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section section-alt section-anchor" id="projects">
+            <div class="heading reveal">
+                <p class="eyebrow">MY WORK &amp; PROJECTS</p>
+                <h2>
+                    Turning Ideas<br />
+                    <em>Into Solutions.</em>
+                </h2>
+                <p class="intro">
+                    A collection of projects developed through academic
+                    studies, practical experience and personal exploration.
+                </p>
+            </div>
+            <div class="projects project-grid">
+                <!-- PROJECT 1: MERVMAP -->
+                <article class="project project-card reveal">
+                    <div class="project-image">
+                        <img alt="MerVmap web application" src="assets/images/projects/mervmap-home.png" />
+                        <span class="project-label">01 / WEB APPLICATION</span>
+                        <button aria-label="View MerVmap image" class="image-zoom" type="button">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                    <div class="project-copy">
+                        <small>TOURISM · TRAVEL &amp; DESTINATION DISCOVERY</small>
+                        <h3>MerVmap</h3>
+                        <p>
+                            A web-based platform developed as my Diploma Final Year Project to provide information about
+                            local attractions, accommodations and services. The system also includes an administration
+                            dashboard for managing website content and information.
+                        </p>
+                        <div class="project-tags">
+                            <span><i class="devicon-laravel-plain"></i> Laravel</span>
+                            <span><i class="devicon-php-plain"></i> PHP</span>
+                            <span><i class="devicon-mysql-plain"></i> MySQL</span>
+                            <span><i class="fa-solid fa-server"></i> Laragon</span>
+                            <span><i class="fa-solid fa-cube"></i> Spline</span>
+                            <span><i class="devicon-bootstrap-plain"></i> Bootstrap</span>
+                        </div>
+                        <!-- 
+                        <a href="YOUR_MERVMAP_LINK" class="project-link" target="_blank" rel="noopener noreferrer">
+                            View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a> -->
+                        <button class="project-link project-details-btn" id="openMervmapGallery" type="button">
+                            View Project Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <!-- MERVMAP SCREENSHOT GALLERY -->
+                <dialog class="mervmap-dialog" id="mervmapGallery">
+                    <button class="dialog-close" onclick="this.closest('dialog').close()" type="button">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="mervmap-gallery-content">
+                        <div class="gallery-heading">
+                            <small style="font-size: 0.85rem;">
+                                DIPLOMA FINAL YEAR PROJECT
+                            </small>
+                            <div class="gallery-title-line">
+                                <span></span>
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <span></span>
+                            </div>
+                        </div>
+                        <div class="gallery-main">
+                            <button aria-label="Previous image" id="mervPrev" type="button">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <img alt="MerVmap Homepage" id="mervMainImage"
+                                src="assets/images/projects/mervmap/mervmap-home.png" />
+                            <button aria-label="Next image" id="mervNext" type="button">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <p class="gallery-caption" id="mervImageCaption">
+                            01 / Homepage
+                        </p>
+                        <div class="gallery-thumbnails">
+                            <img alt="Homepage" data-caption="01 / Homepage"
+                                src="assets/images/projects/mervmap-home.png" />
+                            <img alt="Admin Dashboard" data-caption="02 / Admin Dashboard"
+                                src="assets/images/projects/mervmap-dashboard.png" />
+                            <img alt="Interactive Map" data-caption="03 / Interactive Mersing Map"
+                                src="assets/images/projects/mervmap-map.png" />
+                            <img alt="Landmarks Gallery" data-caption="04 / Landmarks Gallery"
+                                src="assets/images/projects/mervmap-landmarks.png" />
+                            <img alt="Map Details" data-caption="05 / Map Location Details"
+                                src="assets/images/projects/mervmap-map-details.png" />
+                            <img alt="Photo Gallery" data-caption="06 / Photo Gallery"
+                                src="assets/images/projects/mervmap-gallery.png" />
+                            <img alt="User Feedback" data-caption="07 / User Feedback"
+                                src="assets/images/projects/mervmap-feedback.png" />
+                        </div>
+                        <div class="gallery-project-info">
+                            <h4>Key Features</h4>
+                            <div class="mervmap-features">
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <span>Interactive Mersing Map</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-hotel"></i>
+                                    <span>Accommodation Management</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-utensils"></i>
+                                    <span>Restaurant Management</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-calendar-days"></i>
+                                    <span>Event Management</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-images"></i>
+                                    <span>Landmarks &amp; Gallery</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-chart-column"></i>
+                                    <span>Admin Dashboard</span>
+                                </div>
+                            </div>
+                            <p class="mervmap-note">
+                                <i class="fa-solid fa-circle-info"></i>
+                                Live demo is currently unavailable as the original hosting
+                                period has ended. Screenshots are provided to showcase
+                                the completed project.
+                            </p>
+                        </div>
+                    </div>
+                </dialog>
+                <!-- PROJECT 2: PT2SB BUZZ -->
+                <article class="project project-card reveal delay-1">
+                    <div class="project-image">
+                        <img alt="PT2SB Buzz digital bulletin board" src="assets/images/pt2sb.png" />
+                        <span class="project-label">02 / DIGITAL BULLETIN BOARD</span>
+                        <button aria-label="View PT2SB Buzz image" class="image-zoom" type="button">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                    <div class="project-copy">
+                        <small>IT SUPPORT · CONTENT MANAGEMENT</small>
+                        <h3>PT2SB Buzz</h3>
+                        <p>
+                            Supported and managed PT2SB Buzz, a company digital
+                            bulletin board website developed to display announcements,
+                            department information and company updates to employees.
+                        </p>
+                        <div class="project-tags">
+                            <span><i class="devicon-html5-plain"></i> HTML</span>
+                            <span><i class="devicon-css3-plain"></i> CSS</span>
+                            <span><i class="devicon-javascript-plain"></i> JavaScript</span>
+                            <span><i class="devicon-php-plain"></i> PHP</span>
+                            <span><i class="fa-solid fa-headset"></i> IT Support</span>
+                            <span><i class="fa-solid fa-bullhorn"></i> Content Management</span>
+                        </div>
+                        <button class="project-link project-details-btn"
+                            onclick="document.getElementById('pt2sbDetails').showModal()" type="button">
+                            View Project Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <dialog class="project-dialog" id="pt2sbDetails">
+                            <button class="dialog-close" onclick="this.closest('dialog').close()" type="button">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                            <div class="gallery-heading">
+                                <small style="font-size: 0.85rem;">
+                                    DIGITAL BULLETIN BOARD PT2SB BUZZ
+                                </small>
+                                <div class="gallery-title-line">
+                                    <span></span>
+                                    <i class="fa-solid fa-rectangle-list"></i>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <p>
+                                A company digital bulletin board system developed to display
+                                announcements, department information and company updates
+                                to employees.
+                            </p>
+                            <p><strong>Confidentiality:</strong> The system interface and screenshots
+                                cannot be publicly shared due to company confidentiality and
+                                internal information security policies.</p>
+                        </dialog>
+                    </div>
+                </article>
+                <!-- PROJECT 3: WORKSHOP 1 -->
+                <article class="project project-card reveal">
+                    <div class="project-image">
+                        <img alt="MyPetCare Treatment and Health System"
+                            src="assets/images/mypetcare/mypetcare-01.png" />
+                        <span class="project-label">03 / WORKSHOP 1</span>
+                        <button aria-label="View Workshop 1 image" class="image-zoom" type="button">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                    <div class="project-copy">
+                        <small>ACADEMIC PROJECT · VETERINARY MANAGEMENT SYSTEM</small>
+                        <h3>MyPetCare: Treatment &amp; Health System</h3>
+                        <p>
+                            A C++-based veterinary clinic management system designed to
+                            streamline daily clinic operations. It provides a structured
+                            way to manage pet healthcare information while making
+                            administrative tasks more organized and efficient.
+                        </p>
+                        <div class="project-tags">
+                            <span><i class="devicon-cplusplus-plain"></i> C++</span>
+                            <span><i class="fa-solid fa-laptop-code"></i> System Development</span>
+                            <span><i class="fa-solid fa-database"></i> Database Management</span>
+                        </div>
+                        <button class="project-link project-details-btn" id="openMypetcareGallery" type="button">
+                            View Project Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <!-- MYPETCARE GALLERY -->
+                <dialog class="mervmap-dialog" id="mypetcareGallery">
+                    <button class="dialog-close" onclick="this.closest('dialog').close()" type="button">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="mervmap-gallery-content">
+                        <div class="gallery-heading">
+                            <small style="font-size: 0.85rem;">
+                                WORKSHOP 1 · MyPetCare: Treatment &amp; Health System
+                            </small>
+                            <div class="gallery-title-line">
+                                <span></span>
+                                <i class="fa-solid fa-paw"></i>
+                                <span></span>
+                            </div>
+                        </div>
+                        <!-- MAIN IMAGE -->
+                        <div class="gallery-main">
+                            <button aria-label="Previous image" id="mypetPrev" type="button">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <img alt="MyPetCare Main Menu" id="mypetMainImage"
+                                src="assets/images/mypetcare/mypetcare-01.png" />
+                            <button aria-label="Next image" id="mypetNext" type="button">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <p class="gallery-caption" id="mypetImageCaption">
+                            01 / Main Menu
+                        </p>
+                        <!-- THUMBNAILS -->
+                        <div class="gallery-thumbnails">
+                            <img alt="Main Menu" data-caption="01 / Main Menu"
+                                src="assets/images/mypetcare/mypetcare-01.png" />
+                            <img alt="Admin Main Page" data-caption="02 / Admin Main Page"
+                                src="assets/images/mypetcare/mypetcare-02.png" />
+                            <img alt="Staff Account Management" data-caption="03 / Staff Account Management"
+                                src="assets/images/mypetcare/mypetcare-03.png" />
+                            <img alt="Urgent Medical Alert" data-caption="04 / Urgent Medical Alert"
+                                src="assets/images/mypetcare/mypetcare-04.png" />
+                            <img alt="Pet Treatment Tracking" data-caption="05 / Pet Treatment Tracking"
+                                src="assets/images/mypetcare/mypetcare-05.png" />
+                            <img alt="Consultation and Billing" data-caption="06 / Consultation &amp; Billing"
+                                src="assets/images/mypetcare/mypetcare-06.png" />
+                            <img alt="Veterinary Clinic Report" data-caption="07 / Veterinary Clinic Report"
+                                src="assets/images/mypetcare/mypetcare-07.png" />
+                            <img alt="Transaction History" data-caption="08 / Transaction History"
+                                src="assets/images/mypetcare/mypetcare-08.png" />
+                        </div>
+                        <!-- PROJECT INFORMATION -->
+                        <div class="gallery-project-info">
+                            <h4>Project Overview</h4>
+                            <h4>System Overview</h4>
+                            <p>
+                                The system provides separate management functions for administrators
+                                and clinic staff. Administrators can manage staff accounts, monitor
+                                treatment activities and generate clinic reports, while treatment
+                                and billing functions help organize daily veterinary operations.
+                            </p>
+                            <h4>Key Features</h4>
+                            <div class="mervmap-features">
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-users"></i>
+                                    <span>Staff Account Management</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-paw"></i>
+                                    <span>Pet Treatment Tracking</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-notes-medical"></i>
+                                    <span>Medical Record Management</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                    <span>Urgent Medical Alerts</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                                    <span>Consultation &amp; Billing</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-chart-column"></i>
+                                    <span>Clinic Reports &amp; Analytics</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </dialog>
+                <!-- PROJECT 4: BIM SIGN LANGUAGE RECOGNITION -->
+                <article class="project project-card reveal delay-1">
+                    <div class="project-image">
+                        <img alt="BIM Sign Language Recognition project" src="assets/images/bim/signbim-01.png" />
+                        <span class="project-label">04 / WORKSHOP 2</span>
+                        <button aria-label="View BIM AI image" class="image-zoom" type="button">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                    <div class="project-copy">
+                        <small>ARTIFICIAL INTELLIGENCE · COMPUTER VISION</small>
+                        <h3>BIM Sign Language Recognition</h3>
+                        <p>
+                            An AI-powered project that explores real-time Malaysian Sign
+                            Language recognition using hand tracking and machine learning
+                            to help bridge communication gaps.
+                        </p>
+                        <div class="project-tags">
+                            <span><i class="devicon-python-plain"></i> Python</span>
+                            <span><i class="devicon-php-plain"></i> PHP</span>
+                            <span><i class="fa-solid fa-hand"></i> MediaPipe</span>
+                            <span><i class="devicon-tensorflow-original"></i> TensorFlow.js</span>
+                            <span><i class="devicon-javascript-plain"></i> JavaScript</span>
+                            <span><i class="devicon-mysql-plain"></i> MySQL</span>
+                        </div>
+                        <button class="project-link project-details-btn" id="openBimGallery" type="button">
+                            View Project Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <!-- SIGNBIM GALLERY -->
+                <dialog class="mervmap-dialog" id="bimGallery">
+                    <button class="dialog-close" onclick="this.closest('dialog').close()" type="button">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="mervmap-gallery-content">
+                        <!-- GALLERY HEADING -->
+                        <div class="gallery-heading">
+                            <small style="font-size: 0.85rem;">
+                                WORKSHOP 2 :BIM Sign Language Recognition
+                            </small>
+                            <div class="gallery-title-line">
+                                <span></span>
+                                <i class="fa-solid fa-hand"></i>
+                                <span></span>
+                            </div>
+                        </div>
+                        <!-- MAIN IMAGE -->
+                        <div class="gallery-main">
+                            <button aria-label="Previous image" id="bimPrev" type="button">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <img alt="SignBIM Homepage" id="bimMainImage" src="assets/images/bim/signbim-01.png" />
+                            <button aria-label="Next image" id="bimNext" type="button">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <!-- IMAGE CAPTION -->
+                        <p class="gallery-caption" id="bimImageCaption">
+                            01 / SignBIM Homepage
+                        </p>
+                        <!-- THUMBNAILS -->
+                        <div class="gallery-thumbnails">
+                            <img alt="SignBIM Homepage" data-caption="01 / SignBIM Homepage"
+                                src="assets/images/bim/signbim-01.png" />
+                            <img alt="BIM Alphabet Learning" data-caption="02 / BIM Alphabet Learning"
+                                src="assets/images/bim/signbim-02.png" />
+                            <img alt="AI Practice" data-caption="03 / Real-time AI Practice"
+                                src="assets/images/bim/signbim-03.png" />
+                            <img alt="Learning Progress" data-caption="04 / Learning Progress Dashboard"
+                                src="assets/images/bim/signbim-04.png" />
+                            <img alt="3D Hand Model" data-caption="05 / Interactive 3D Hand Model"
+                                src="assets/images/bim/signbim-05.png" />
+                        </div>
+                        <!-- PROJECT INFORMATION -->
+                        <div class="gallery-project-info">
+                            <h4>Project Overview</h4>
+                            <p>
+                                SignBIM is an interactive web-based learning platform
+                                designed to help beginners learn Bahasa Isyarat Malaysia
+                                (BIM) alphabets. It combines 3D hand demonstrations and
+                                AI-powered gesture recognition to create a more engaging
+                                and interactive learning experience.
+                            </p>
+                            <p>
+                                The platform also provides interactive quizzes and
+                                learning progress tracking to support independent
+                                practice and improve users' understanding of BIM.
+                            </p>
+                            <!-- KEY FEATURES -->
+                            <h4>Key Features</h4>
+                            <div class="mervmap-features">
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    <span>BIM Alphabet Learning (A–Z)</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-cube"></i>
+                                    <span>3D Hand Demonstrations</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-brain"></i>
+                                    <span>AI-powered Gesture Recognition</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span>Camera-based AI Practice</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-gamepad"></i>
+                                    <span>Interactive Quizzes</span>
+                                </div>
+                                <div class="mervmap-feature">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                    <span>Learning Progress Tracking</span>
+                                </div>
+                            </div>
+                            <!-- LOCAL DEVELOPMENT NOTE -->
+                            <p class="mervmap-note">
+                                <i class="fa-solid fa-circle-info"></i>
+                                The system is currently running on a local development
+                                environment. Online deployment is planned.
+                            </p>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </section>
+        <div class="project-lightbox" id="projectLightbox">
+            <button aria-label="Close image" class="project-lightbox-close" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img alt="Project preview" id="projectLightboxImage" src="" />
+        </div>
+    </main>
+    <footer>
+        <p>Open to new opportunities and meaningful connections. Feel free to reach out!</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
