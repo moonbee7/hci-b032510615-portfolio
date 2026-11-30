@@ -4181,3 +4181,42 @@ footer {
         animation: none;
     }
 }
+
+/* NAVBAR FIX - TABLET & SMALL LAPTOP */
+
+@media (min-width: 721px) and (max-width: 1100px) {
+
+    .nav-wrap {
+        gap: 12px;
+        padding: 0 18px;
+    }
+
+    .brand {
+        font-size: .95rem;
+    }
+
+    .nav-links {
+        gap: clamp(6px, 1vw, 12px);
+        min-width: 0;
+        padding-right: 0;
+    }
+
+    .nav-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        height: auto;
+        padding: 6px 0;
+        font-size: .68rem;
+        white-space: nowrap;
+    }
+
+    .nav-label {
+        display: inline;
+    }
+
+    .nav-icon {
+        display: none;
+    }
+}
