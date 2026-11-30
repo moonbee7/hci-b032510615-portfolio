@@ -4105,50 +4105,20 @@ footer {
     }
 }
 
-
-/* SKILLS CATEGORY SPACING */
-.skill-category {
-    margin-top: 27px;
-}
-
-.skill-category .pink {
-    margin-bottom: 13px;
-}
-
-.skill-category .tags {
-    margin-top: 0;
-}
-
-/* SKILLS PERSONAL NOTE */
-.skills-note {
+.hero-monogram {
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    overflow: hidden;
     display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    margin-top: 24px;
-    padding: 16px 18px;
-    background: var(--surface-light);
-    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
 }
 
-.skills-note i {
-    color: var(--pink-light);
-    margin-top: 4px;
-}
-
-.skills-note p {
-    margin: 0;
-    color: var(--muted);
-    font-size: .85rem;
-    line-height: 1.7;
-}
-
-/* MOBILE */
-@media (max-width: 650px) {
-    .skill-category {
-        margin-top: 23px;
-    }
-
-    .skills-note {
-        padding: 14px;
-    }
+.hero-monogram img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
 }
