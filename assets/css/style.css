@@ -4152,3 +4152,32 @@ footer {
 .visual-circle {
     transition: filter 0.4s ease;
 }
+
+/* FLOATING PROFILE IMAGE */
+
+.hero-monogram img {
+    animation: portraitFloat 5s ease-in-out infinite;
+    will-change: transform;
+}
+
+@keyframes portraitFloat {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-8px) scale(1.025);
+    }
+}
+
+/* Pause movement when hovering */
+.hero-visual:hover .hero-monogram img {
+    animation-play-state: paused;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .hero-monogram img {
+        animation: none;
+    }
+}
