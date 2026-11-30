@@ -4122,3 +4122,33 @@ footer {
     object-position: center;
     border-radius: 50%;
 }
+
+/* HERO HOVER HIGHLIGHT EFFECT */
+
+.hero-monogram {
+    transition: box-shadow 0.4s ease, filter 0.4s ease;
+}
+
+/* Image highlight */
+.hero-visual:hover .hero-monogram {
+    box-shadow:
+        0 0 15px rgba(231, 164, 190, 0.35),
+        0 0 35px rgba(231, 164, 190, 0.2);
+
+    filter: brightness(1.08);
+}
+
+/* Outer circle highlight */
+.hero-visual:hover .circle-one {
+    filter: drop-shadow(0 0 8px rgba(231, 164, 190, 0.35));
+}
+
+/* Inner circle highlight */
+.hero-visual:hover .circle-two {
+    filter: drop-shadow(0 0 10px rgba(231, 164, 190, 0.45));
+}
+
+/* Smooth transition */
+.visual-circle {
+    transition: filter 0.4s ease;
+}
