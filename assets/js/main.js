@@ -538,3 +538,123 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
+
+
+
+// =====================================
+// 10. CERTIFICATE IMAGE LIGHTBOX
+// =====================================
+document.addEventListener("DOMContentLoaded", () => {
+    const certificateGrid = document.querySelector(".certificate-grid");
+
+    if (!certificateGrid) return;
+
+    const lightbox = document.createElement("div");
+    lightbox.className = "certificate-lightbox";
+
+    lightbox.innerHTML = `
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous certificate">
+            &#10094;
+        </button>
+
+        <img src="" alt="Certificate Preview">
+
+        <button class="lightbox-nav lightbox-next" aria-label="Next certificate">
+            &#10095;
+        </button>
+
+        <span class="lightbox-counter">01 / 01</span>
+    `;
+
+    document.body.appendChild(lightbox);
+
+    const previewImage = lightbox.querySelector("img");
+    const closeButton = lightbox.querySelector(".lightbox-close");
+    const previousButton = lightbox.querySelector(".lightbox-prev");
+    const nextButton = lightbox.querySelector(".lightbox-next");
+    const counter = lightbox.querySelector(".lightbox-counter");
+
+    let visibleImages = [];
+    let currentIndex = 0;
+
+    function getVisibleImages() {
+        return [...certificateGrid.querySelectorAll(".certificate-card")]
+            .filter(card => card.style.display !== "none")
+            .map(card => card.querySelector(".certificate-image img"))
+            .filter(Boolean);
+    }
+
+    function showCertificate(index) {
+        if (!visibleImages.length) return;
+
+        currentIndex = (index + visibleImages.length) % visibleImages.length;
+
+        const image = visibleImages[currentIndex];
+
+        previewImage.src = image.src;
+        previewImage.alt = image.alt || "Certificate Preview";
+
+        counter.textContent =
+            `${String(currentIndex + 1).padStart(2, "0")} / ${String(visibleImages.length).padStart(2, "0")}`;
+
+        const hasMultipleImages = visibleImages.length > 1;
+
+        previousButton.style.display = hasMultipleImages ? "flex" : "none";
+        nextButton.style.display = hasMultipleImages ? "flex" : "none";
+    }
+
+    certificateGrid.addEventListener("click", event => {
+        const image = event.target.closest(".certificate-image img");
+
+        if (!image) return;
+
+        visibleImages = getVisibleImages();
+        currentIndex = visibleImages.indexOf(image);
+
+        if (currentIndex === -1) return;
+
+        showCertificate(currentIndex);
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+    });
+
+    function closeLightbox() {
+        lightbox.classList.remove("active");
+        document.body.style.overflow = "";
+        previewImage.src = "";
+    }
+
+    previousButton.addEventListener("click", () => {
+        showCertificate(currentIndex - 1);
+    });
+
+    nextButton.addEventListener("click", () => {
+        showCertificate(currentIndex + 1);
+    });
+
+    closeButton.addEventListener("click", closeLightbox);
+
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) {
+            closeLightbox();
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (!lightbox.classList.contains("active")) return;
+
+        if (event.key === "Escape") {
+            closeLightbox();
+        }
+
+        if (event.key === "ArrowRight") {
+            showCertificate(currentIndex + 1);
+        }
+
+        if (event.key === "ArrowLeft") {
+            showCertificate(currentIndex - 1);
+        }
+    });
+});
