@@ -50,6 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 
+
     // =====================================
     // 3. REVEAL ANIMATION
     // =====================================
@@ -80,7 +81,6 @@ document.addEventListener("DOMContentLoaded", () => {
             element.classList.add("visible");
         });
     }
-
 
     // =====================================
     // 4. SCROLL PROGRESS BAR
